@@ -1,0 +1,122 @@
+[
+ {
+  "person": "Tim Cook",
+  "local_file": "img/tim-cook.jpg",
+  "commons_file": "File:Tim Cook in New York City - 2026 (cropped).jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ATim_Cook_in_New_York_City_-_2026_%28cropped%29.jpg",
+  "author": "Dati Bendo / European Union",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "credit_line": "https://audiovisual.ec.europa.eu/media/photo/P-070500/00-07",
+  "modifications": "resized",
+  "downloaded": "2026-12-05"
+ },
+ {
+  "person": "Elon Musk",
+  "local_file": "img/elon-musk.jpg",
+  "commons_file": "File:Elon Musk - 54820081119 (3x4 cropped, Rule of thirds).jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AElon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg",
+  "author": "Gage Skidmore",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "credit_line": "https://www.flickr.com/photos/gageskidmore/54820081119/",
+  "modifications": "resized",
+  "downloaded": "2026-12-05"
+ },
+ {
+  "person": "Jensen Huang",
+  "local_file": "img/jensen-huang.jpg",
+  "commons_file": "File:Jensen Huang Stanford 2026-04-30 010 (cropped).jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AJensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg",
+  "author": "Anderseidesvik",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "credit_line": "Own work",
+  "modifications": "resized",
+  "downloaded": "2026-12-05"
+ },
+ {
+  "person": "Satya Nadella",
+  "local_file": "img/satya-nadella.jpg",
+  "commons_file": "File:MS-Exec-Nadella-Satya-2017-08-31-22 (cropped).jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMS-Exec-Nadella-Satya-2017-08-31-22_%28cropped%29.jpg",
+  "author": "Brian Smale and Microsoft",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "credit_line": "Satya Nadella Microsoft leadership profile page",
+  "modifications": "resized",
+  "downloaded": "2026-12-05"
+ },
+ {
+  "person": "Sundar Pichai",
+  "local_file": "img/sundar-pichai.jpg",
+  "commons_file": "File:Sundar Pichai - 2023 (cropped).jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASundar_Pichai_-_2023_%28cropped%29.jpg",
+  "author": "Photographer: Lukasz Kobus (European Commission)",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "credit_line": "https://audiovisual.ec.europa.eu/en/photo-details/P-061142~2F00-14",
+  "modifications": "resized",
+  "downloaded": "2026-12-05"
+ },
+ {
+  "person": "Jeff Bezos",
+  "local_file": "img/jeff-bezos.jpg",
+  "commons_file": "File:260202-D-PM193-2205 SECWAR Arsenal of Freedom Tour - Florida (3x4 cropped on Bezos and rotated).jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg",
+  "author": "SECWAR",
+  "license": "Public domain",
+  "license_url": null,
+  "credit_line": "https://www.flickr.com/photos/68842444@N03/55075390829/",
+  "modifications": "resized",
+  "downloaded": "2026-12-05"
+ },
+ {
+  "person": "Mark Zuckerberg",
+  "local_file": "img/mark-zuckerberg.jpg",
+  "commons_file": "File:P20260929DT-1655 (55561811540) (cropped 2).jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AP20260929DT-1655_%2855561811540%29_%28cropped_2%29.jpg",
+  "author": "The White House",
+  "license": "Public domain",
+  "license_url": null,
+  "credit_line": "P20260929DT-1655",
+  "modifications": "resized",
+  "downloaded": "2026-12-05"
+ },
+ {
+  "person": "Hock Tan",
+  "local_file": "img/hock-tan.jpg",
+  "commons_file": "File:Hock Tan 2022.png",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AHock_Tan_2022.png",
+  "author": "Greg Bezat, d/b/a Bezat Video Group",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "credit_line": "This image was provided by Broadcom. It is the official headshot of Hock Tan taken by the company.",
+  "modifications": "resized",
+  "downloaded": "2026-12-05"
+ },
+ {
+  "person": "Bill Gates",
+  "local_file": "img/bill-gates.jpg",
+  "commons_file": "File:Bill Gates at the European Commission - P067383-987995 (cropped) 5.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ABill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg",
+  "author": "Bogdan Hoyaux / European Union",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "credit_line": "https://audiovisual.ec.europa.eu/en/photo/P-067383~2F00-01",
+  "modifications": "resized",
+  "downloaded": "2026-12-05"
+ },
+ {
+  "person": "C.C. Wei",
+  "local_file": "img/cc-wei.jpg",
+  "commons_file": "File:TSMC CC Wei and Trump 2025.png",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ATSMC_CC_Wei_and_Trump_2025.png",
+  "author": "White House",
+  "license": "Public domain",
+  "license_url": null,
+  "credit_line": "YouTube: https://www.youtube.com/watch?v=kQO50OiUcrw – View/save archived versions on archive.org",
+  "modifications": "cropped to the speaker's face and resized (original shows President Trump and Commerce Secretary Lutnick beside him)",
+  "downloaded": "2026-12-05"
+ }
+]
