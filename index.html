@@ -28,6 +28,7 @@ h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,5vw,52px);li
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:18px 0;border-bottom:2px solid #000}
 .controls .grp{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.controls .sep{width:1px;height:22px;background:#ccc;margin:0 6px}
 .controls label{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--mute);margin-right:4px}
 .btn{border:1px solid #bbb;background:#fff;padding:7px 12px;font-size:13px;cursor:pointer;border-radius:999px;font-family:inherit}
 .btn.on{background:#000;color:#fff;border-color:#000}
@@ -116,9 +117,11 @@ footer .in{max-width:1180px;margin:0 auto}
   <button class="btn on" data-sort="value_created_usd">Value created</button>
   <button class="btn" data-sort="shared_pct">% shared</button>
   <button class="btn" data-sort="kept_usd">Kept (low first)</button>
-  <button class="btn" data-sort="name">A–Z</button></div>
+  <button class="btn" data-sort="name">A–Z</button>
+  <span class="sep"></span>
+  <button class="btn" id="foundersOnly" type="button">Founders only</button></div>
  <div class="spacer"></div>
- <div class="grp"><button class="btn" id="foundersOnly" type="button">Founders only</button>
+ <div class="grp">
  <select id="country"><option value="">All countries</option></select>
  <select id="type"><option value="">All types</option></select>
  <input type="search" id="q" placeholder="Search name or company"></div>
